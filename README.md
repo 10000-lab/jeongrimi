@@ -5,7 +5,7 @@
 <p align="center">이번 버전: <b>눈 치우기 친구들</b> (산타 · 루돌프 · 눈사람)</p>
 
 <p align="center">
-  <a href="../../releases/latest"><b>⬇️ 최신 버전 내려받기</b></a>
+  <a href="https://github.com/10000-lab/jeongrimi/releases/latest"><b>⬇️ 최신 버전 내려받기</b></a>
 </p>
 
 ---
