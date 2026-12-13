@@ -7,6 +7,7 @@
 <p align="center">
   <a href="https://github.com/10000-lab/jeongrimi/releases/latest"><b>⬇️ 최신 버전 내려받기</b></a>
 </p>
+<p align="center">🪟 <b>윈도우 전용</b> (Windows 10 / 11, 64비트) · 맥(Mac)·크롬북·태블릿에서는 실행되지 않아요.</p>
 
 ---
 
@@ -47,7 +48,9 @@ A. 캐릭터 오른쪽 버튼 → 종료를 누른 뒤 exe 파일을 지우면 �
 
 ## 지원 환경
 
-- Windows 10 / 11 (64비트)
+- **윈도우 전용**: Windows 10 / 11 (64비트)
+- 맥(Mac), 크롬북, 태블릿·휴대폰에서는 실행되지 않아요.
+- Windows 7 / 8에서도 실행되지 않아요.
 
 ---
 
